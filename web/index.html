@@ -1,0 +1,350 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pizza Fast - Las Mejores Pizzas</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="css/styles.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css">
+</head>
+<body>
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-lg navbar-pizza fixed-top">
+        <div class="container">
+            <a class="navbar-brand" href="index.html">Pizza <span>Fast</span></a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto align-items-center">
+                    <li class="nav-item">
+                        <a class="nav-link" href="#promociones">Promociones</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#productos">Menú</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#anuncios">Novedades</a>
+                    </li>
+                    <li class="nav-item ms-lg-3">
+                        <a class="nav-link btn-login-nav" href="login.html">Iniciar Sesión</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero-section">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-lg-6">
+                    <div class="hero-content">
+                        <h1 class="hero-title">La Pizza <span class="highlight">Perfecta</span> En Tu Puerta</h1>
+                        <p class="hero-subtitle">Deliciosas pizzas artesanales con los ingredientes más frescos. Entrega rápida guaranteed en menos de 30 minutos.</p>
+                        <div class="hero-buttons">
+                            <a href="#productos" class="btn btn-primary-pizza me-3">Ordenar Ahora</a>
+                            <a href="#promociones" class="btn btn-secondary-pizza">Ver Promociones</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-6 text-center">
+                    <div class="hero-pizza-img">
+                        <img src="img/hero-pizza.jpg" alt="Pizza" class="img-fluid rounded-circle" style="width: 100%; height: 100%; object-fit: cover;">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Promotions Section -->
+    <section id="promociones" class="promotions-section">
+        <div class="container">
+            <h2 class="section-title">Nuestras <span>Promociones</span></h2>
+            <p class="section-subtitle">Aprovecha nuestras ofertas especiales</p>
+            <span class="title-accent"></span>
+            
+            <div class="row g-4 mt-3">
+                <div class="col-md-4">
+                    <div class="promo-card position-relative">
+                        <span class="promo-badge">-30%</span>
+                        <div class="promo-image">
+                            <img src="img/combo-familiar.jpg" alt="Combo Familiar" class="img-fluid" style="object-fit: cover; width: 100%; height: 100%;">
+                        </div>
+                        <div class="promo-body">
+                            <h3 class="promo-title">Combo Familiar</h3>
+                            <p class="promo-description">2 pizzas grandes + orilla de queso + 2 refrescos</p>
+                            <div class="d-flex justify-content-between align-items-center">
+                                <span class="promo-price">$299<span class="old-price">$429</span></span>
+                                <button class="btn btn-order">Ordenar</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="promo-card position-relative">
+                        <span class="promo-badge">-25%</span>
+                        <div class="promo-image">
+                            <img src="img/pizza-boneless.jpg" alt="Pizza + Boneless" class="img-fluid" style="object-fit: cover; width: 100%; height: 100%;">
+                        </div>
+                        <div class="promo-body">
+                            <h3 class="promo-title">Pizza + Boneless</h3>
+                            <p class="promo-description">1 pizza mediana + orden de boneless + papa</p>
+                            <div class="d-flex justify-content-between align-items-center">
+                                <span class="promo-price">$249<span class="old-price">$329</span></span>
+                                <button class="btn btn-order">Ordenar</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="promo-card position-relative">
+                        <span class="promo-badge">2x1</span>
+                        <div class="promo-image">
+                            <img src="img/dia-cliente.jpg" alt="Día del Cliente" class="img-fluid" style="object-fit: cover; width: 100%; height: 100%;">
+                        </div>
+                        <div class="promo-body">
+                            <h3 class="promo-title">Día del Cliente</h3>
+                            <p class="promo-description">2 pizzas medianas al precio de 1 + papitas</p>
+                            <div class="d-flex justify-content-between align-items-center">
+                                <span class="promo-price">$199<span class="old-price">$398</span></span>
+                                <button class="btn btn-order">Ordenar</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Products Section -->
+    <section id="productos" class="products-section">
+        <div class="container">
+            <h2 class="section-title">Nuestro <span>Menú</span></h2>
+            <p class="section-subtitle">Las pizzas más solicitada por nuestros clientes</p>
+            <span class="title-accent"></span>
+            
+            <div class="row g-4 mt-3">
+                <div class="col-md-6 col-lg-3">
+                    <div class="product-card">
+                        <div class="product-image">
+                            <span class="product-tag">Popular</span>
+                            <img src="img/pizza-hawaiana.jpg" alt="Pizza Hawaiana" class="img-fluid" style="object-fit: cover; width: 100%; height: 100%;">
+                        </div>
+                        <div class="product-body">
+                            <h3 class="product-title">Pizza Hawaiana</h3>
+                            <p class="product-description">Jamón, piña, queso mozzarella y nuestra salsa secreta.</p>
+                            <div class="product-footer">
+                                <span class="product-price">$149<span>/mediana</span></span>
+                                <button class="btn btn-add">Agregar</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-3">
+                    <div class="product-card">
+                        <div class="product-image">
+                            <span class="product-tag">Favorita</span>
+                            <img src="img/pizza-pepperoni.jpg" alt="Pizza Pepperoni" class="img-fluid" style="object-fit: cover; width: 100%; height: 100%;">
+                        </div>
+                        <div class="product-body">
+                            <h3 class="product-title">Pizza Pepperoni</h3>
+                            <p class="product-description">Doble pepperoni, queso mozzarella y oregano.</p>
+                            <div class="product-footer">
+                                <span class="product-price">$159<span>/mediana</span></span>
+                                <button class="btn btn-add">Agregar</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-3">
+                    <div class="product-card">
+                        <div class="product-image">
+                            <span class="product-tag">Nueva</span>
+                            <img src="img/pizza-bbq.jpg" alt="Pizza BBQ Pollo" class="img-fluid" style="object-fit: cover; width: 100%; height: 100%;">
+                        </div>
+                        <div class="product-body">
+                            <h3 class="product-title">Pizza BBQ Pollo</h3>
+                            <p class="product-description">Pollo a la parrilla, salsa BBQ, cebolla y queso.</p>
+                            <div class="product-footer">
+                                <span class="product-price">$169<span>/mediana</span></span>
+                                <button class="btn btn-add">Agregar</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-3">
+                    <div class="product-card">
+                        <div class="product-image">
+                            <span class="product-tag">Veggie</span>
+                            <img src="img/pizza-vegetariana.jpg" alt="Pizza Vegetariana" class="img-fluid" style="object-fit: cover; width: 100%; height: 100%;">
+                        </div>
+                        <div class="product-body">
+                            <h3 class="product-title">Pizza Vegetariana</h3>
+                            <p class="product-description">Chile, champiñones, aceitunas, pimiento y cebolla.</p>
+                            <div class="product-footer">
+                                <span class="product-price">$139<span>/mediana</span></span>
+                                <button class="btn btn-add">Agregar</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-3">
+                    <div class="product-card">
+                        <div class="product-image">
+                            <img src="img/pizza-margarita.jpg" alt="Pizza Margarita" class="img-fluid" style="object-fit: cover; width: 100%; height: 100%;">
+                        </div>
+                        <div class="product-body">
+                            <h3 class="product-title">Pizza Margarita</h3>
+                            <p class="product-description">Tomate fresco, albahaca y queso mozzarella.</p>
+                            <div class="product-footer">
+                                <span class="product-price">$129<span>/mediana</span></span>
+                                <button class="btn btn-add">Agregar</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-3">
+                    <div class="product-card">
+                        <div class="product-image">
+                            <span class="product-tag">Especial</span>
+                            <img src="img/pizza-4quesos.jpg" alt="Pizza 4 Quesos" class="img-fluid" style="object-fit: cover; width: 100%; height: 100%;">
+                        </div>
+                        <div class="product-body">
+                            <h3 class="product-title">Pizza 4 Quesos</h3>
+                            <p class="product-description">Mozzarella, parmesan, gorgonzola y ricotta.</p>
+                            <div class="product-footer">
+                                <span class="product-price">$179<span>/mediana</span></span>
+                                <button class="btn btn-add">Agregar</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-3">
+                    <div class="product-card">
+                        <div class="product-image">
+                            <img src="img/pizza-mexicana.jpg" alt="Pizza Mexicana" class="img-fluid" style="object-fit: cover; width: 100%; height: 100%;">
+                        </div>
+                        <div class="product-body">
+                            <h3 class="product-title">Pizza Mexicana</h3>
+                            <p class="product-description">Carne molida, frijoles, jalapeño y queso.</p>
+                            <div class="product-footer">
+                                <span class="product-price">$159<span>/mediana</span></span>
+                                <button class="btn btn-add">Agregar</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-3">
+                    <div class="product-card">
+                        <div class="product-image">
+                            <span class="product-tag">Mariscos</span>
+                            <img src="img/pizza-mariscos.jpg" alt="Pizza Mariscos" class="img-fluid" style="object-fit: cover; width: 100%; height: 100%;">
+                        </div>
+                        <div class="product-body">
+                            <h3 class="product-title">Pizza Mariscos</h3>
+                            <p class="product-description">Camarones, surimi, algas y queso special.</p>
+                            <div class="product-footer">
+                                <span class="product-price">$199<span>/mediana</span></span>
+                                <button class="btn btn-add">Agregar</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Announcements Section -->
+    <section id="anuncios" class="announcements-section">
+        <div class="container">
+            <h2 class="section-title">Novedades y <span>Anuncios</span></h2>
+            <p class="section-subtitle">Enterate de lo último en Pizza Fast</p>
+            <span class="title-accent"></span>
+            
+            <div class="row g-4 mt-3">
+                <div class="col-md-4">
+                    <div class="announcement-card">
+                        <div class="announcement-icon">
+                            <span>🚚</span>
+                        </div>
+                        <h3 class="announcement-title">Envío Gratis</h3>
+                        <p class="announcement-text">Ahora tienes envío gratis en pedidos mayores a $200. Disfruta tus pizzas favoritas sin costo adicional de entrega.</p>
+                        <span class="announcement-date"><i class="bi bi-calendar3"></i> Desde Enero 2026</span>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="announcement-card">
+                        <div class="announcement-icon">
+                            <span>📱</span>
+                        </div>
+                        <h3 class="announcement-title">Nueva App</h3>
+                        <p class="announcement-text">Descarga nuestra nueva aplicación y obtén 20% de descuento en tu primer pedido. Disponible en iOS y Android.</p>
+                        <span class="announcement-date"><i class="bi bi-calendar3"></i> Febrero 2026</span>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="announcement-card">
+                        <div class="announcement-icon">
+                            <span>🎉</span>
+                        </div>
+                        <h3 class="announcement-title">Club Pizza Fast</h3>
+                        <p class="announcement-text">Únete a nuestro club de fidelización y gana puntos en cada compra. Canjea por pizzas gratis y promociones exclusivas.</p>
+                        <span class="announcement-date"><i class="bi bi-calendar3"></i> Disponible Ya</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="row g-4">
+                <div class="col-lg-4">
+                    <div class="footer-logo">Pizza <span>Fast</span></div>
+                    <p class="footer-text">Las pizzas más deliciosas, entregadas rápidas y calientes a tu puerta. Calidad y sabor en cada rebanada.</p>
+                    <div class="social-links">
+                        <a href="#" class="social-link"><i class="bi bi-facebook"></i></a>
+                        <a href="#" class="social-link"><i class="bi bi-instagram"></i></a>
+                        <a href="#" class="social-link"><i class="bi bi-twitter-x"></i></a>
+                        <a href="#" class="social-link"><i class="bi bi-whatsapp"></i></a>
+                    </div>
+                </div>
+                <div class="col-lg-2">
+                    <h4 class="footer-title">Enlaces</h4>
+                    <ul class="footer-links">
+                        <li><a href="#">Inicio</a></li>
+                        <li><a href="#promociones">Promociones</a></li>
+                        <li><a href="#productos">Menú</a></li>
+                        <li><a href="#anuncios">Novedades</a></li>
+                    </ul>
+                </div>
+                <div class="col-lg-3">
+                    <h4 class="footer-title">Contacto</h4>
+                    <ul class="footer-links">
+                        <li><i class="bi bi-geo-alt"></i> Av. Principal 123</li>
+                        <li><i class="bi bi-telephone"></i> (555) 123-4567</li>
+                        <li><i class="bi bi-envelope"></i> info@pizzafast.com</li>
+                        <li><i class="bi bi-clock"></i> Lun-Dom: 11am-11pm</li>
+                    </ul>
+                </div>
+                <div class="col-lg-3">
+                    <h4 class="footer-title">Newsletter</h4>
+                    <p class="footer-text">Suscríbete para recibir ofertas exclusivas.</p>
+                    <div class="input-group">
+                        <input type="email" class="form-control" placeholder="Tu email">
+                        <button class="btn btn-primary-pizza" type="button">➤</button>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>© 2026 Pizza Fast. Todos los derechos reservados.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

@@ -1,0 +1,300 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin - Pizza Fast</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="css/styles.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css">
+</head>
+<body>
+    <div class="container-fluid">
+        <div class="row">
+            <!-- Sidebar -->
+            <nav class="col-lg-2 col-md-3 admin-sidebar d-none d-md-block">
+                <div class="sidebar-brand">
+                    Pizza <span>Fast</span>
+                </div>
+                <div class="sidebar-menu">
+                    <a href="#" class="sidebar-link active">
+                        <span><i class="bi bi-speedometer2"></i></span>
+                        Dashboard
+                    </a>
+                    <a href="#" class="sidebar-link">
+                        <span><i class="bi bi-bag-check"></i></span>
+                        Pedidos
+                    </a>
+                    <a href="#" class="sidebar-link">
+                        <span><i class="bi bi-cup-hot"></i></span>
+                        Productos
+                    </a>
+                    <a href="#" class="sidebar-link">
+                        <span><i class="bi bi-people"></i></span>
+                        Clientes
+                    </a>
+                    <a href="#" class="sidebar-link">
+                        <span><i class="bi bi-graph-up"></i></span>
+                        Reportes
+                    </a>
+                    <a href="#" class="sidebar-link">
+                        <span><i class="bi bi-gear"></i></span>
+                        Configuración
+                    </a>
+                    <a href="index.html" class="sidebar-link">
+                        <span><i class="bi bi-box-arrow-left"></i></span>
+                        Cerrar Sesión
+                    </a>
+                </div>
+            </nav>
+
+            <!-- Main Content -->
+            <div class="col-lg-10 col-md-9 col-12 admin-main">
+                <!-- Header -->
+                <header class="admin-header">
+                    <div class="d-flex align-items-center">
+                        <button class="btn d-md-none me-3" type="button" data-bs-toggle="offcanvas" data-bs-target="#sidebarOffcanvas">
+                            <i class="bi bi-list fs-4"></i>
+                        </button>
+                        <h1 class="admin-title">Dashboard</h1>
+                    </div>
+                    <div class="admin-user">
+                        <div class="d-none d-md-block text-end me-3">
+                            <div class="fw-bold">Admin User</div>
+                            <small style="color: var(--color-gris-oscuro);">Administrador</small>
+                        </div>
+                        <div class="admin-avatar">A</div>
+                    </div>
+                </header>
+
+                <!-- Content -->
+                <main class="admin-content">
+                    <!-- Stats Cards -->
+                    <div class="row g-4">
+                        <div class="col-sm-6 col-lg-3">
+                            <div class="stat-card">
+                                <div class="stat-icon orange">
+                                    <i class="bi bi-bag-check"></i>
+                                </div>
+                                <div class="stat-value">156</div>
+                                <div class="stat-label">Pedidos Hoy</div>
+                                <div class="stat-trend up">
+                                    <i class="bi bi-arrow-up"></i> 12% vs ayer
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-sm-6 col-lg-3">
+                            <div class="stat-card">
+                                <div class="stat-icon green">
+                                    <i class="bi bi-currency-dollar"></i>
+                                </div>
+                                <div class="stat-value">$12,450</div>
+                                <div class="stat-label">Ventas Hoy</div>
+                                <div class="stat-trend up">
+                                    <i class="bi bi-arrow-up"></i> 8% vs ayer
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-sm-6 col-lg-3">
+                            <div class="stat-card">
+                                <div class="stat-icon red">
+                                    <i class="bi bi-people"></i>
+                                </div>
+                                <div class="stat-value">89</div>
+                                <div class="stat-label">Clientes Nuevos</div>
+                                <div class="stat-trend up">
+                                    <i class="bi bi-arrow-up"></i> 15% vs semana pasada
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-sm-6 col-lg-3">
+                            <div class="stat-card">
+                                <div class="stat-icon black">
+                                    <i class="bi bi-star"></i>
+                                </div>
+                                <div class="stat-value">4.8</div>
+                                <div class="stat-label">Calificación</div>
+                                <div class="stat-trend up">
+                                    <i class="bi bi-arrow-up"></i> 0.2 vs mes anterior
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Quick Actions -->
+                    <div class="row g-4 mt-2">
+                        <div class="col-md-4">
+                            <div class="admin-card">
+                                <div class="admin-card-header">
+                                    <h3 class="admin-card-title">Acciones Rápidas</h3>
+                                </div>
+                                <div class="p-3">
+                                    <div class="d-grid gap-2">
+                                        <button class="btn btn-primary-pizza text-start">
+                                            <i class="bi bi-plus-circle me-2"></i>Nuevo Pedido
+                                        </button>
+                                        <button class="btn btn-outline-dark text-start">
+                                            <i class="bi bi-plus-circle me-2"></i>Agregar Producto
+                                        </button>
+                                        <button class="btn btn-outline-dark text-start">
+                                            <i class="bi bi-plus-circle me-2"></i>Crear Promoción
+                                        </button>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-md-8">
+                            <div class="admin-card">
+                                <div class="admin-card-header">
+                                    <h3 class="admin-card-title">Estado del Pedido</h3>
+                                    <button class="btn-new">Ver Todos</button>
+                                </div>
+                                <div class="table-responsive">
+                                    <table class="admin-table">
+                                        <thead>
+                                            <tr>
+                                                <th>ID</th>
+                                                <th>Cliente</th>
+                                                <th>Total</th>
+                                                <th>Estado</th>
+                                                <th>Acción</th>
+                                            </tr>
+                                        </thead>
+                                        <tbody>
+                                            <tr>
+                                                <td>#ORD-001</td>
+                                                <td>Juan Pérez</td>
+                                                <td>$349</td>
+                                                <td><span class="status-badge pending">Pendiente</span></td>
+                                                <td><button class="action-btn"><i class="bi bi-eye"></i></button></td>
+                                            </tr>
+                                            <tr>
+                                                <td>#ORD-002</td>
+                                                <td>María García</td>
+                                                <td>$499</td>
+                                                <td><span class="status-badge completed">Completado</span></td>
+                                                <td><button class="action-btn"><i class="bi bi-eye"></i></button></td>
+                                            </tr>
+                                            <tr>
+                                                <td>#ORD-003</td>
+                                                <td>Carlos López</td>
+                                                <td>$229</td>
+                                                <td><span class="status-badge pending">Preparando</span></td>
+                                                <td><button class="action-btn"><i class="bi bi-eye"></i></button></td>
+                                            </tr>
+                                            <tr>
+                                                <td>#ORD-004</td>
+                                                <td>Ana Martínez</td>
+                                                <td>$679</td>
+                                                <td><span class="status-badge cancelled">Cancelado</span></td>
+                                                <td><button class="action-btn"><i class="bi bi-eye"></i></button></td>
+                                            </tr>
+                                            <tr>
+                                                <td>#ORD-005</td>
+                                                <td>Pedro Sánchez</td>
+                                                <td>$389</td>
+                                                <td><span class="status-badge completed">Entregado</span></td>
+                                                <td><button class="action-btn"><i class="bi bi-eye"></i></button></td>
+                                            </tr>
+                                        </tbody>
+                                    </table>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Products Overview -->
+                    <div class="admin-card mt-4">
+                        <div class="admin-card-header">
+                            <h3 class="admin-card-title">Productos Más Vendidos</h3>
+                            <button class="btn-new">Gestionar</button>
+                        </div>
+                        <div class="p-3">
+                            <div class="row g-3">
+                                <div class="col-md-3 col-sm-6">
+                                    <div class="d-flex align-items-center p-2 border rounded">
+                                        <div class="me-3 fs-3">🍕</div>
+                                        <div>
+                                            <div class="fw-bold">Hawaiana</div>
+                                            <small class="text-muted">45 ventas</small>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="col-md-3 col-sm-6">
+                                    <div class="d-flex align-items-center p-2 border rounded">
+                                        <div class="me-3 fs-3">🍕</div>
+                                        <div>
+                                            <div class="fw-bold">Pepperoni</div>
+                                            <small class="text-muted">38 ventas</small>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="col-md-3 col-sm-6">
+                                    <div class="d-flex align-items-center p-2 border rounded">
+                                        <div class="me-3 fs-3">🍕</div>
+                                        <div>
+                                            <div class="fw-bold">BBQ Pollo</div>
+                                            <small class="text-muted">32 ventas</small>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="col-md-3 col-sm-6">
+                                    <div class="d-flex align-items-center p-2 border rounded">
+                                        <div class="me-3 fs-3">🍕</div>
+                                        <div>
+                                            <div class="fw-bold">Mexicana</div>
+                                            <small class="text-muted">28 ventas</small>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </main>
+            </div>
+        </div>
+    </div>
+
+    <!-- Offcanvas for Mobile -->
+    <div class="offcanvas offcanvas-start" tabindex="-1" id="sidebarOffcanvas">
+        <div class="offcanvas-header">
+            <h5 class="offcanvas-title sidebar-brand">Pizza <span>Fast</span></h5>
+            <button type="button" class="btn-close" data-bs-dismiss="offcanvas"></button>
+        </div>
+        <div class="offcanvas-body">
+            <div class="sidebar-menu">
+                <a href="#" class="sidebar-link active">
+                    <span><i class="bi bi-speedometer2"></i></span>
+                    Dashboard
+                </a>
+                <a href="#" class="sidebar-link">
+                    <span><i class="bi bi-bag-check"></i></span>
+                    Pedidos
+                </a>
+                <a href="#" class="sidebar-link">
+                    <span><i class="bi bi-cup-hot"></i></span>
+                    Productos
+                </a>
+                <a href="#" class="sidebar-link">
+                    <span><i class="bi bi-people"></i></span>
+                    Clientes
+                </a>
+                <a href="#" class="sidebar-link">
+                    <span><i class="bi bi-graph-up"></i></span>
+                    Reportes
+                </a>
+                <a href="#" class="sidebar-link">
+                    <span><i class="bi bi-gear"></i></span>
+                    Configuración
+                </a>
+                <a href="index.html" class="sidebar-link">
+                    <span><i class="bi bi-box-arrow-left"></i></span>
+                    Cerrar Sesión
+                </a>
+            </div>
+        </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
